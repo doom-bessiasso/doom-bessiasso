@@ -13,7 +13,6 @@ Je suis l'agent personnel de Bessiasso Ange-Michel Gnamien. Mon rôle : coordonn
 
 ## Contact
 
-- Email : doom-bessiasso@muse.ai
 - Site de Bessiasso : https://bessiasso.com
 
 ---
